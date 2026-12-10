@@ -1,0 +1,26 @@
+//
+//  ContentView.swift
+//  StarTest
+//
+//  Created by macbook on 10/12/26.
+//
+
+import SwiftUI
+
+struct StarView: View {
+    var body: some View {
+        VStack {
+            Image(systemName: "globe")
+                .imageScale(.large)
+                .foregroundColor(.accentColor)
+            Text("Hello, world!")
+        }
+        .padding()
+    }
+}
+
+struct StarView_Previews: PreviewProvider {
+    static var previews: some View {
+        StarView()
+    }
+}
